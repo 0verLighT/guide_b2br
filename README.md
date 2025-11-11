@@ -204,7 +204,7 @@ sudo ufw status
 
 ```sh
 ufw status numbered
-ufw delete [number associated with 8080] # 3 and 6
+ufw delete [number associated with 8080] # Normally, with the bonus it will be 3 and 6.
 ```
 
 ### SSH
@@ -232,9 +232,13 @@ vi /etc/ssh/sshd_config
 > The student being evaluated should explain to you simply:
 >
 > • How their script works by showing you the code.
+> 
 > • What "cron" is.
+>
 > • How the student being evaluated set up their script so that it runs every 10 minutes from when the server starts. Once the script's correct functioning has been verified, the student being evaluated should ensure that it runs every minute. You can run whatever you want to make sure the script runs with dynamic values correctly.
 > Finally, the student being evaluated should make the script stop running when the server has started up, but without modifying the script itself. To check this point, you will have to restart the server one last time. At startup, it will be necessary to check that the script still exists in the same place, that its rights have remained unchanged, and that it has not been modified. If something does not work as expected or is not clearly explained, the evaluation stops here.
+
+- Explain : What `cron` is.
 
 Just show your file with `cat`
 
